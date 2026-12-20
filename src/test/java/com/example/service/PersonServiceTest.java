@@ -37,9 +37,9 @@ class PersonServiceTest {
 
     @Test
     void lookupIgnoresIdCase() {
-        Person record = service.getAll().get(2);
-        record.setId("MiXeD");
-        assertSame(record, service.getPerson("mixed"));
+        Person person = service.getAll().get(2);
+        person.setId("MiXeD");
+        assertSame(person, service.getPerson("mixed"));
     }
 
     @Test
